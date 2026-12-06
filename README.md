@@ -1,17 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=3&section=header" width="100%"/>
+# Shelly Chahar
 
-```text
- ____  _          _ _          ____ _           _
-/ ___|| |__   ___| | |_   _   / ___| |__   __ _| |__   __ _ _ __
-\___ \| '_ \ / _ \ | | | | | | |   | '_ \ / _` | '_ \ / _` | '__|
- ___) | | | |  __/ | | |_| | | |___| | | | (_| | | | | (_| | |
-|____/|_| |_|\___|_|_|\__, |  \____|_| |_|\__,_|_| |_|\__,_|_|
-                      |___/
-```
+**Kubernetes · Cloud Native · AI Agents**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=7EE787&center=true&vCenter=true&width=640&height=28&duration=2500&lines=%24+kubectl+get+pods+--all-namespaces;%24+triton+triage+--auto+--safety-rails%3Don;%24+gh+pr+list+--author+shellyco-code+--state+merged;%24+echo+%22open+to+internships%22)](https://github.com/shellyco-code)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=7EE787&center=true&vCenter=true&width=640&height=28&duration=2500&lines=kubectl+get+pods+--all-namespaces;triton+triage+--safety-rails%3Don;40+merged+upstream+PRs;open+to+internships)](https://github.com/shellyco-code)
 
 [![Portfolio](https://img.shields.io/badge/portfolio-shellychahar.vercel.app-0d1117?style=flat-square&logo=vercel&logoColor=7EE787&labelColor=161b22)](https://shellychahar.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/linkedin-in%2Fshellychahar-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=161b22)](https://linkedin.com/in/shellychahar)
