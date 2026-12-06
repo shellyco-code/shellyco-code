@@ -1,15 +1,20 @@
 <div align="center">
 
-# Shelly Chahar
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,50:7F77DD,100:0f0f0f&height=200&section=header&text=SHELLY%20CHAHAR&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Kubernetes%20%7C%20Cloud%20Native%20%7C%20AI%20Agents&descAlignY=55&descColor=AFA9EC" width="100%"/>
 
-**Kubernetes · Cloud Native · AI Agents**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=AFA9EC&center=true&vCenter=true&width=640&height=30&duration=2500&lines=kubectl+get+pods+--all-namespaces;triton+triage+--safety-rails%3Don;40+merged+upstream+PRs;open+to+internships)](https://github.com/shellyco-code)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=7EE787&center=true&vCenter=true&width=640&height=28&duration=2500&lines=kubectl+get+pods+--all-namespaces;triton+triage+--safety-rails%3Don;40+merged+upstream+PRs;open+to+internships)](https://github.com/shellyco-code)
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/portfolio-shellychahar.vercel.app-0d1117?style=flat-square&logo=vercel&logoColor=7EE787&labelColor=161b22)](https://shellychahar.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/linkedin-in%2Fshellychahar-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=161b22)](https://linkedin.com/in/shellychahar)
-[![Email](https://img.shields.io/badge/mail-shellychahar57%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=ff7b72&labelColor=161b22)](mailto:shellychahar57@gmail.com)
-![Status](https://img.shields.io/badge/status-open_to_internships-0d1117?style=flat-square&labelColor=161b22&color=7EE787)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shellychahar.vercel.app-7F77DD?style=for-the-badge&logo=vercel&logoColor=white)](https://shellychahar.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shellychahar)
+[![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shellychahar57@gmail.com)
+
+<br/>
+
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_INTERNSHIPS-97C459?style=flat-square)
+![Open Source](https://img.shields.io/badge/UPSTREAM_PRS-40_MERGED-AFA9EC?style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=shellyco-code&color=7F77DD&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
@@ -27,7 +32,7 @@ shelly@github:~$ neofetch
     (|     | )       Shell:     Go, Python, TypeScript
    /'\_   _/`\       Infra:     Kubernetes, Docker, Prometheus, GitHub Actions
    \___)=(___/       Building:  Triton (AI on-call agent for K8s), Mentora
-                     Upstream:  40 merged PRs across 11 CNCF-style projects
+                     Upstream:  40 merged PRs across 11 repositories
                      Status:    open to internships
 ```
 
@@ -81,20 +86,20 @@ shelly@github:~$ cat skills.conf
 
 ```ini
 [languages]
-go          = learning, used in k8s-interface and Kubescape work
-python      = daily driver (Triton, FastAPI)
-typescript  = React / Node projects
-sql         = SQLite, Firestore
+go            = learning, used in k8s-interface and Kubescape work
+python        = daily driver (Triton, FastAPI)
+typescript    = React / Node projects
+sql           = SQLite, Firestore
 
 [cloud_native]
-kubernetes  = RBAC, controllers, pod failure triage
-docker      = non-root, read-only containers
+kubernetes    = RBAC, controllers, pod failure triage
+docker        = non-root, read-only containers
 observability = Prometheus metrics
-ci          = GitHub Actions
+ci            = GitHub Actions
 
 [ai]
-agents      = tool-calling loops, untrusted-model design, evals
-llm         = Groq (Llama / gpt-oss)
+agents        = tool-calling loops, untrusted-model design, evals
+llm           = Groq (Llama / gpt-oss)
 ```
 
 <div align="center">
@@ -128,15 +133,17 @@ shelly@github:~$ git log --oneline --graph -n 4
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shellyco-code&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=7EE787&icon_color=7EE787&text_color=c9d1d9" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shellyco-code&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=7EE787&text_color=c9d1d9" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=shellyco-code&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=AFA9EC&icon_color=7F77DD&text_color=ffffff" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shellyco-code&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=AFA9EC&text_color=ffffff" height="165"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shellyco-code&bg_color=0d1117&color=7EE787&line=7EE787&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shellyco-code&bg_color=0d1117&color=AFA9EC&line=7F77DD&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 ```console
 shelly@github:~$ echo "thanks for stopping by" && exit
 ```
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,50:7F77DD,100:0f0f0f&height=120&section=footer" width="100%"/>
