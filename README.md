@@ -20,9 +20,7 @@
 
 ---
 
-```console
-shelly@github:~$ neofetch
-```
+### `shelly@github:~$ neofetch`
 
 ```text
        .--.          shelly@github
@@ -38,14 +36,12 @@ shelly@github:~$ neofetch
 
 ---
 
-```console
-shelly@github:~$ kubectl get projects -o wide
-```
+### `shelly@github:~$ kubectl get projects -o wide`
 
 ```text
-NAME      READY   STATUS      STACK                                      EVIDENCE
-triton    1/1     Running     Python, FastAPI, Groq, K8s, Prometheus     18/18 evals, v1.2.0
-mentora   1/1     Running     React, Express, Firebase, Groq, Three.js   live demo, CI green
+NAME      READY   STATUS    STACK                                    EVIDENCE
+triton    1/1     Running   Python, FastAPI, Groq, K8s, Prometheus   18/18 evals, v1.2.0
+mentora   1/1     Running   React, Express, Firebase, Groq           live demo, CI green
 ```
 
 | Project | What it does | Links |
@@ -55,21 +51,18 @@ mentora   1/1     Running     React, Express, Firebase, Groq, Three.js   live de
 
 ---
 
-```console
-shelly@github:~$ gh pr list --author shellyco-code --state merged --json repository | jq 'group_by(.repository) | length'
-11
-```
+### `shelly@github:~$ gh pr list --author shellyco-code --state merged`
 
 ```text
-REPO                                 MERGED   WHAT I WORKED ON
-kubescape/kubescape                  17       CEL parity tests, Kustomize/Helm remediation, --show-evidence
-kubescape/k8s-interface              8        workload discovery, CronJob hashes, GKE provider detection
-microcks/microcks                    3        API mocking and testing
-kubescape/regolibrary                2        CSI secret-store rule fix, reviewPaths evidence
-velero-io/velero                     2        backup and restore
-sustainable-computing-io/kepler      2        energy monitoring fixes
-goharbor/harbor-cli                  2        CLI bug fixes
-+ kuadrant-operator, cytoscape-web, cgal, openml-python   1 each
+REPO                            MERGED  FOCUS
+kubescape/kubescape             17      CEL parity tests, Kustomize/Helm fixes
+kubescape/k8s-interface         8       Discovery, CronJob hashes, GKE parsing
+microcks/microcks               3       API mocking and testing
+kubescape/regolibrary           2       CSI rule fix, reviewPaths evidence
+velero-io/velero                2       Backup and restore
+sustainable-computing-io/kepler 2       Energy monitoring fixes
+goharbor/harbor-cli             2       CLI bug fixes
+kuadrant, cytoscape, cgal, openml 1 ea  Operator, graph layout, C++, Python ML
 ```
 
 <div align="center">
@@ -80,9 +73,7 @@ goharbor/harbor-cli                  2        CLI bug fixes
 
 ---
 
-```console
-shelly@github:~$ cat skills.conf
-```
+### `shelly@github:~$ cat skills.conf`
 
 ```ini
 [languages]
@@ -118,14 +109,12 @@ llm           = Groq (Llama / gpt-oss)
 
 ---
 
-```console
-shelly@github:~$ git log --oneline --graph -n 4
-```
+### `shelly@github:~$ git log --oneline --graph -n 4`
 
 ```text
 * a1f3c2e (HEAD) Shipped Triton v1.2.0, 18/18 K8s failure evals passing
-* 7b9d0e4 Contributing to Kubescape, Velero and other CNCF projects (40 merged PRs)
-* 3c58a17 Improving Mentora: deterministic job-fit scoring, Zod validation, route tests
+* 7b9d0e4 Contributing to Kubescape & Velero (40 merged upstream PRs)
+* 3c58a17 Improving Mentora: job-fit scoring, Zod validation, route tests
 * 91e2f6b Learning Go, Kubernetes internals and DSA
 ```
 
@@ -133,16 +122,16 @@ shelly@github:~$ git log --oneline --graph -n 4
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shellyco-code&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=AFA9EC&icon_color=7F77DD&text_color=ffffff" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shellyco-code&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=AFA9EC&text_color=ffffff" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shellyco-code&theme=tokyonight" height="185"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shellyco-code&theme=tokyonight" height="185"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shellyco-code&theme=tokyonight" width="100%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shellyco-code&bg_color=0d1117&color=AFA9EC&line=7F77DD&point=ffffff&area=true&hide_border=true" width="100%"/>
-
-```console
-shelly@github:~$ echo "thanks for stopping by" && exit
-```
+`shelly@github:~$ echo "thanks for stopping by" && exit`
 
 </div>
 
